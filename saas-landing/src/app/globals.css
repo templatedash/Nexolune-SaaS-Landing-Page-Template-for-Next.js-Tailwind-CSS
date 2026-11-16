@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Design tokens — change these to re-theme the whole template.
+------------------------------------------------------------------- */
+@theme {
+  --color-cream: #f4f1e8;
+  --color-cream-2: #ebe6d8;
+  --color-forest: #10302a;
+  --color-forest-2: #1b4a40;
+  --color-ink: #0b1a17;
+  --color-sage: #5d716b;
+  --color-line: #d9d3c2;
+  --color-lime: #c9f26b;
+  --color-lilac: #cbbcff;
+  --color-lilac-soft: #ebe5ff;
+
+  --font-sans: var(--font-body);
+  --font-display: var(--font-heading);
+
+  --animate-drift: drift 7s ease-in-out infinite;
+  --animate-pulse-dot: pulse-dot 2s ease-out infinite;
+
+  @keyframes drift {
+    0%, 100% { transform: translate(0, 0) rotate(var(--r, 0deg)); }
+    50% { transform: translate(0, -8px) rotate(var(--r, 0deg)); }
+  }
+  @keyframes pulse-dot {
+    0% { box-shadow: 0 0 0 0 rgb(201 242 107 / 0.7); }
+    100% { box-shadow: 0 0 0 10px rgb(201 242 107 / 0); }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+}
+
+/* Fine grid used in the dark hero */
+.bg-grid {
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
