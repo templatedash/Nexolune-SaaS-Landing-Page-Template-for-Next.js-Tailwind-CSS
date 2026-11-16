@@ -5,7 +5,7 @@ import { Arrow, Check, LogoMark } from "./icons";
 /* ---------------- Spotlights (zig-zag features) ---------------- */
 export function Spotlights() {
   return (
-    <section id="features" className="scroll-mt-24 py-24 md:py-36">
+    <section id="features" className="scroll-mt-32 py-24 md:py-36">
       <div className="mx-auto max-w-6xl px-5">
         <div className="max-w-3xl">
           <h2 className="font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.03em] md:text-6xl">
@@ -135,7 +135,7 @@ function SpotlightVisual({ kind }: { kind: "rules" | "checkin" | "report" }) {
 /* ---------------- How it works + stats ---------------- */
 export function Process() {
   return (
-    <section id="how" className="scroll-mt-24 bg-ink py-24 text-cream md:py-32">
+    <section id="how" className="scroll-mt-32 bg-ink py-24 text-cream md:py-32">
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-16 px-5 lg:grid-cols-[0.9fr_1.1fr]">
         <div className="lg:sticky lg:top-32 lg:self-start">
           <p className="text-sm font-semibold text-lime">How it works</p>
@@ -217,7 +217,7 @@ export function Testimonials() {
 /* ---------------- FAQ ---------------- */
 export function Faq() {
   return (
-    <section id="faq" className="scroll-mt-24 py-24 md:py-32">
+    <section id="faq" className="scroll-mt-32 py-24 md:py-32">
       <div className="mx-auto max-w-3xl px-5">
         <h2 className="text-center font-display text-4xl font-extrabold tracking-[-0.03em] md:text-5xl">Good questions</h2>
         <div className="mt-12 space-y-3">

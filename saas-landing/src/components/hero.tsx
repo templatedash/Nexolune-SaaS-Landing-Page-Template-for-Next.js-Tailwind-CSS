@@ -8,7 +8,7 @@ export function Hero() {
       <div className="bg-grid absolute inset-0 [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" aria-hidden />
       <div className="absolute -right-40 top-10 h-[520px] w-[520px] rounded-full bg-lime/10 blur-3xl" aria-hidden />
 
-      <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-16 px-5 pb-20 pt-36 lg:grid-cols-[1.1fr_1fr] lg:pb-28 lg:pt-44">
+      <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-16 px-5 pb-20 pt-48 lg:grid-cols-[1.1fr_1fr] lg:pb-28 lg:pt-56">
         {/* Copy — centered on phones & tablets, left-aligned from 1024px */}
         <div className="min-w-0 text-center lg:text-left">
           <p className="inline-flex items-center gap-2.5 text-sm font-medium text-lime">

@@ -9,7 +9,7 @@ export function Pricing() {
   const [yearly, setYearly] = useState(true);
 
   return (
-    <section id="pricing" className="scroll-mt-24 border-t border-line py-24 md:py-32">
+    <section id="pricing" className="scroll-mt-32 border-t border-line py-24 md:py-32">
       <div className="mx-auto max-w-6xl px-5">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <h2 className="max-w-xl font-display text-4xl font-extrabold leading-[1.02] tracking-[-0.03em] md:text-6xl">
